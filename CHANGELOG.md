@@ -1,5 +1,10 @@
 # Changelog
 
+## 22.0.2 [2026-12-06]
+
+* Upgrade dev dependencies: Angular 22.3, ng-packagr 22.3, ESLint 10.16, angular-eslint 22.8, typescript-eslint 8.74, tslib 2.9, rimraf 6.1.4
+* Fix `npm audit` vulnerabilities in dev dependencies (`cross-spawn`, `fast-uri`)
+
 ## 22.0.1 [2026-09-03]
 
 * Upgrade dev dependencies: Angular 22.2, ng-packagr 22.2, ESLint 10, angular-eslint 22.5, typescript-eslint 8.71, socket.io-client 4.8.4, dayjs 1.11.23
