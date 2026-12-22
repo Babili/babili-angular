@@ -1,5 +1,10 @@
 # Changelog
 
+## 22.0.3 [2026-12-22]
+
+* Upgrade dev dependencies: Angular 22.3.4, ESLint 10.17, typescript-eslint 8.77, rimraf 6.1.6
+* Fix `npm audit` vulnerabilities in dev dependencies (`ws`, `probe-image-size`)
+
 ## 22.0.2 [2026-12-06]
 
 * Upgrade dev dependencies: Angular 22.3, ng-packagr 22.3, ESLint 10.16, angular-eslint 22.8, typescript-eslint 8.74, tslib 2.9, rimraf 6.1.4
